@@ -1,0 +1,158 @@
+
+    body{
+        margin:0;
+        padding:0;
+        }
+    header{
+        background:#3b5775;
+        color:white;
+        padding:15px;
+        width:100%;
+        }
+ nav a{
+    text-align: center;
+     }
+        
+nav a, header a{
+        color:white;
+        font-size: 23px;
+        margin-right:15px;
+        text-decoration:none;
+        text-align: center;
+        }
+   
+ nav a{
+     text-align: center;
+     }
+        
+nav a, header a{
+  color:white;
+  font-size: 23px;
+  margin-right:15px;
+  text-decoration:none;
+  text-align: center;
+        }
+h1{
+ text-align: center;
+           
+font-size: 40px;
+        }
+        
+.articles{
+  display:flex;
+  flex-wrap:wrap;
+  gap:20px;
+  padding:20px;
+        }
+        
+ .card{
+        width:250px;
+        border:1px solid #ccc;
+        padding:10px;
+        }
+        
+.card img{
+        width:100%;
+        height:160px;
+        object-fit:cover;
+        }
+        
+ .article{
+        padding:20px;
+        }
+        
+ .article img{
+        width:400px;
+        }   
+ 
+    
+        
+ .contact{
+        display:flex;
+        flex-direction:column;
+        width:400px;
+        gap:15px;
+        margin:40px auto;
+        }
+        
+ .contact input,
+ .contact textarea{
+        padding:12px;
+        border:1px solid #ccc;
+        font-size:16px;
+        }
+        
+ .contact textarea{
+        height:150px;
+        }
+        
+.contact button{
+            background:#405e7c;
+            color:white;
+            padding:10px 20px;
+            border:none;
+            cursor:pointer;
+            width:auto;
+            align-self:center;
+            }
+ .ajouter{
+          display:flex;
+          flex-direction:column;
+          width:400px;
+          gap:10px;
+         margin:40px auto;
+                }
+                
+ .ajouter label{
+         font-weight:bold;
+         font-size: large;
+                }
+                .contact label{
+                    font-weight:bold;
+                    font-size: large;
+                           }
+                
+ .ajouter input[type="text"],
+  .ajouter input[type="file"],
+  .ajouter textarea{
+          padding:10px;
+          border:1px solid #ccc;
+         font-size:15px;
+                }
+                
+ #label_photo{
+          background:#eee;
+          padding:10px;
+         text-align:center;
+         cursor:pointer;
+          border:1px solid #ccc;
+                }
+                
+ .ajouter button{
+    background:#405e7c;
+    color:white;
+    padding:10px 20px;
+    border:none;
+    cursor:pointer;
+    width:auto;
+    align-self:center;
+                }
+                
+     .ajouter button:hover{
+         background:#6989a8;
+                }
+            
+            
+            footer{
+            background:#3b5775;
+            color:white;
+            text-align:center;
+            padding:15px;
+            width:100%;
+            }
+    
+    @media(max-width:768px){
+    .articles{
+    flex-direction:column;
+    }
+    }
